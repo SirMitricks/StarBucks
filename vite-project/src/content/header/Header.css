@@ -1,0 +1,16 @@
+header{
+    width: 100vw;
+    height: 10vh;
+    display: flex;
+    
+}
+nav{
+    width: 60%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+img{
+    width: 18vw;
+    height: 4vh;
+}
